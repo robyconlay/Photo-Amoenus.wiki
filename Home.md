@@ -12,4 +12,12 @@ ID gruppo: 26
 ## Link repo
 https://github.com/robyconlay-uni/Photo-Amoenus
 
-## Spint Backlog
+## Sprint Backlog
+
+## Definition of done
+?
+
+## Sprint 1
+### Sprint goals
+
+#
