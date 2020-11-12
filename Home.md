@@ -13,6 +13,7 @@ ID gruppo: 26
 https://github.com/robyconlay-uni/Photo-Amoenus
 
 ## Sprint Backlog
+https://docs.google.com/spreadsheets/d/1fWl5HTTk-kpKAbVN-4UY3hRSt0ySqcz3_Jre_l53v-s/
 
 ## Definition of done
 ?
