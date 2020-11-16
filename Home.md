@@ -22,3 +22,19 @@ https://docs.google.com/spreadsheets/d/1fWl5HTTk-kpKAbVN-4UY3hRSt0ySqcz3_Jre_l53
 ### Sprint goals
 
 #
+
+# Documentazione
+## repo documentazione di node.js
+https://github.com/matteocontrini/nodejs-fundamentals
+
+**consiglio fortementente di leggere le sezioni**
+ [expressjs-i-middleware-come-moduli](https://github.com/matteocontrini/nodejs-fundamentals#expressjs-i-middleware-come-moduli) e [cose-moderne-promise](https://github.com/matteocontrini/nodejs-fundamentals#cose-moderne-promise)
+
+## playlist di video tutorial su come creare un'api RESTful (solo backend)
+https://www.youtube.com/playlist?list=PL55RiY5tL51q4D-B63KBnygU6opNPFk_q
+
+## tutorial basi di MongoDB 
+https://www.tutorialspoint.com/mongodb/index.htm 
+
+## documentazione mongoose
+https://mongoosejs.com/
