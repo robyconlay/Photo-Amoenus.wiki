@@ -7,7 +7,7 @@ ID gruppo: 26
 * bonmassarivan (Ivan Bonmassar)
 * GiovanniMistura96 (Giovanni Mistura)
 * MarcoCarraro-1 (Marco Carraro)
-* plimp-speck (Davide Vinciguerra)
+* plimp-speck (Davide Vinciguerra) - 201616
 
 ## Link repo
 https://github.com/robyconlay-uni/Photo-Amoenus
