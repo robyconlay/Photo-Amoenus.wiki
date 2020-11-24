@@ -1,9 +1,9 @@
 Welcome to the Photo-Amoenus wiki!
 
-## Link repo
+## Link repository
 https://github.com/robyconlay-uni/Photo-Amoenus
 
-## Architettura
+## Architettura e organizzazione repository
 All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' contenent i riferimenti ad altre pagine .js facenti parte del progetto, il file 'nodemon.json' contenente le principali impostazioni del nostro Database e le cartelle: 'lib', 'static' e 'node_modules'. Di quest'ultima non approfondiremo il contenuto.
 La cartella 'lib' contiene una cartella 'models' e tre file di tipo .js:
 * app.js
