@@ -28,9 +28,6 @@ La cartella 'static' contiene invece i file .html "statici" facenti parte della 
 ### Strategia di branching
 Durante questo primo Sprint il gruppo ha optato per utilizzare la strategia del "Feature Branch Workflow".
 
-### Sprint Backlog
-https://docs.google.com/spreadsheets/d/1fWl5HTTk-kpKAbVN-4UY3hRSt0ySqcz3_Jre_l53v-s/
-
 ### Definition of done
 Il primo Sprint potrà considerarsi concluso nel momento in cui:
 * l'utente avrà la possibilità di crearsi un suo profilo all'interno del sistema
@@ -46,9 +43,13 @@ Il primo Sprint potrà considerarsi concluso nel momento in cui:
   un'immagine rappresentativa del luogo stesso
 
 ## Sprint 1
-### Sprint goals
+### Sprint Goals
 Nel corso di questo primo Sprint l'obiettivo del gruppo è stato quello di fornire una base solida dei vari metodi back-end del proprio progetto. Permettere quindi all'utente di utilizzare metodi quali 'get', 'post', 'patch' e 'delete' senza creare conflitti all'interno del Database. Si è quindi puntato ad implementare le principali funzioni di login e registrazione per un utente, con relativa aggiunta all'interno del Database, come anche di luoghi, compresi di specifiche. I luoghi possono essere richiamati tutti assieme, all'interno della pagina di ricerca, oppure è possibile visualizzarne le informazioni di un luogo singolo, identificato attraverso il suo id. 
 La parte di front-end è stata meno sviluppata, poichè considerata parte integrante del secondo sprint, per questo motivo ne è stata implementata solo una parte minimale necessaria a mostrare attraverso il browser il funzionamento del sistema. 
+
+### Sprint Planning
+#### Link allo Sprint Backlog #1
+https://docs.google.com/spreadsheets/d/1fWl5HTTk-kpKAbVN-4UY3hRSt0ySqcz3_Jre_l53v-s/
 
 #
 
