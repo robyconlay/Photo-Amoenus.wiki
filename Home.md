@@ -4,7 +4,7 @@ Welcome to the Photo-Amoenus wiki!
 ID gruppo: 26
 ### Account
 * robyconlay-uni (Roberto Mazzalai) - 202248
-* bonmassarivan (Ivan Bonmassar) / 202340
+* bonmassarivan (Ivan Bonmassar) - 202340
 * GiovanniMistura96 (Giovanni Mistura) - 201984
 * MarcoCarraro-1 (Marco Carraro) - 203068
 * plimp-speck (Davide Vinciguerra) - 201616
