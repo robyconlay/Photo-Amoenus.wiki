@@ -2,7 +2,7 @@ Welcome to the Photo-Amoenus wiki!
 ## Info membri
 
 ID gruppo: 26
-### Account
+### Accounts
 * robyconlay-uni (Roberto Mazzalai) - 202248
 * bonmassarivan (Ivan Bonmassar) - 202340
 * GiovanniMistura96 (Giovanni Mistura) - 201984
