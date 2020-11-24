@@ -1,5 +1,6 @@
-## Parte Introduttiva
 Welcome to the Photo-Amoenus wiki!
+
+## Parte Introduttiva
 
 ### Link repository
 https://github.com/robyconlay-uni/Photo-Amoenus
