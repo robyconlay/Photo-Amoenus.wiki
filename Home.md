@@ -1,4 +1,17 @@
 Welcome to the Photo-Amoenus wiki!
+
+## Link repo
+https://github.com/robyconlay-uni/Photo-Amoenus
+
+## Architettura
+All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' contenent i riferimenti ad altre pagine .js facenti parte del progetto, il file 'nodemon.json' contenente le principali impostazioni del nostro Database e le cartelle: 'lib', 'static' e 'node_modules'. Di quest'ultima non approfondiremo il contenuto.
+La cartella 'lib' contiene una cartella 'models' e tre file di tipo .js:
+* app.js
+* locations.js
+* registration.js
+Il primo file 'app' funge da middleware per le varie parti del progetto, mentre 'locations' e 'registration' contengono le principali funzioni svolte dal sistema, legate appunto ai luoghi ed agli utenti. Nella cartella 'models' invece sono contenuti i modelli delle strutture dati che vengono salvate nel Database (anche qui, il luogo e l'utente).
+La cartella 'static' contiene invece i file .html "statici" facenti parte della parte front-end del progetto. Ad essi si aggiunge un unico file di tipo .js all'interno del quale sono specificate le varie funzioni di script utilizzate dalle pagine .html stesse.
+
 ## Info membri
 
 ID gruppo: 26
@@ -8,9 +21,6 @@ ID gruppo: 26
 * GiovanniMistura96 (Giovanni Mistura) - 201984
 * MarcoCarraro-1 (Marco Carraro) - 203068
 * plimp-speck (Davide Vinciguerra) - 201616
-
-## Link repo
-https://github.com/robyconlay-uni/Photo-Amoenus
 
 ## Sprint Backlog
 https://docs.google.com/spreadsheets/d/1fWl5HTTk-kpKAbVN-4UY3hRSt0ySqcz3_Jre_l53v-s/
