@@ -1,9 +1,10 @@
+## Parte Introduttiva
 Welcome to the Photo-Amoenus wiki!
 
-## Link repository
+### Link repository
 https://github.com/robyconlay-uni/Photo-Amoenus
 
-## Info membri
+### Info membri
 
 ID gruppo: 26
 #### Accounts
@@ -13,7 +14,7 @@ ID gruppo: 26
 * MarcoCarraro-1 (Marco Carraro) - 203068
 * plimp-speck (Davide Vinciguerra) - 201616
 
-## Architettura e organizzazione repository
+### Architettura e organizzazione repository
 All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' contenent i riferimenti ad altre pagine .js facenti parte del progetto, il file 'nodemon.json' contenente le principali impostazioni del nostro Database e le cartelle: 'lib', 'static' e 'node_modules'. Di quest'ultima non approfondiremo il contenuto.
 La cartella 'lib' contiene una cartella 'models' e tre file di tipo .js:
 * app.js
@@ -23,13 +24,13 @@ La cartella 'lib' contiene una cartella 'models' e tre file di tipo .js:
 Il primo file 'app' funge da middleware per le varie parti del progetto, mentre 'locations' e 'registration' contengono le principali funzioni svolte dal sistema, legate appunto ai luoghi ed agli utenti. Nella cartella 'models' invece sono contenuti i modelli delle strutture dati che vengono salvate nel Database (anche qui, il luogo e l'utente).
 La cartella 'static' contiene invece i file .html "statici" facenti parte della parte front-end del progetto. Ad essi si aggiunge un unico file di tipo .js all'interno del quale sono specificate le varie funzioni di script utilizzate dalle pagine .html stesse.
 
-## Strategia di branching
+### Strategia di branching
 Durante questo primo Sprint il gruppo ha optato per utilizzare la strategia del "Feature Branch Workflow".
 
-## Sprint Backlog
+### Sprint Backlog
 https://docs.google.com/spreadsheets/d/1fWl5HTTk-kpKAbVN-4UY3hRSt0ySqcz3_Jre_l53v-s/
 
-## Definition of done
+### Definition of done
 Il primo Sprint potrà considerarsi concluso nel momento in cui:
 * l'utente avrà la possibilità di crearsi un suo profilo all'interno del sistema
 * l'utente sarà in grado di effettuare un'azione di login e, analogamente, di logout
