@@ -9,6 +9,7 @@ La cartella 'lib' contiene una cartella 'models' e tre file di tipo .js:
 * app.js
 * locations.js
 * registration.js
+
 Il primo file 'app' funge da middleware per le varie parti del progetto, mentre 'locations' e 'registration' contengono le principali funzioni svolte dal sistema, legate appunto ai luoghi ed agli utenti. Nella cartella 'models' invece sono contenuti i modelli delle strutture dati che vengono salvate nel Database (anche qui, il luogo e l'utente).
 La cartella 'static' contiene invece i file .html "statici" facenti parte della parte front-end del progetto. Ad essi si aggiunge un unico file di tipo .js all'interno del quale sono specificate le varie funzioni di script utilizzate dalle pagine .html stesse.
 
