@@ -1,4 +1,4 @@
-Welcome to the Photo-Amoenus wiki!
+# Welcome to the Photo-Amoenus wiki!
 
 ## Parte Introduttiva
 
@@ -63,11 +63,15 @@ Una fase importante all'interno del nostro progetto, riguardo il Backlog Groomin
 ### How To Demo
 Per avviare il server e il nostro servizio in generale c'è bisogno innanzitutto di installare le dipendenze necessarie.
 Per fare ciò si può digitare nel terminale 
+
 `npm install`
 
 Alternativamente se non dovesse scaricare tutte le dipendenze necessarie bisognerà scaricarle manualmente con:
+
 `npm init
+
 npm install --save express`
+
 
 ### Sprint Retrospective
 In questo nostro primo sprint sono emersi dei punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e anche la volontà di tutti i membri del gruppo di essere disponibili. Infatti c'è da dire che la collaborazione è andata bene senza troppi intoppi, fattore anche favorito dal continuo confronto su Discord o altre app di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
