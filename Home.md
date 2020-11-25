@@ -64,6 +64,9 @@ Una fase importante all'interno del nostro progetto, riguardo il Backlog Groomin
 
 ### Sprint Retrospective
 In questo nostro primo sprint sono emersi dei punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e anche la volontà di tutti i membri del gruppo di essere disponibili. Infatti c'è da dire che la collaborazione è andata bene senza troppi intoppi, fattore anche favorito dal continuo confronto su Discord o altre app di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
+Github è stato ovviamente fondamentale nella condivisione del codice e nonostante qualche problema iniziale, siamo riusciti a implementarlo in modo da migliorare la produttività.
+Uno dei problemi trovati durante questo sprint è il poco tempo dedicato al testing, quindi per il prossimo sprint bisognerà implementare il testing prima in modo da riuscire a fare il debugging con più comodità.
+In conclusione, è stato uno sprint sicuramente produttivo in quanto abbiamo raggiunto l'obiettivo di avere una base solida di backend per poterci dedicare alla parte di frontend in sprint futuri.
 
 ## Documentazione
 ### Repository documentazione di node.js
