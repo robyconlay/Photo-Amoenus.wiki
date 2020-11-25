@@ -87,6 +87,11 @@ Per accedere alla homepage del servizio bisognerà cercare `localhost:8000`.
 Per testare la parte di registrazione bisognerà fare delle chiamate POST tramite postman all'URL `localhost:8000/user/signup` con il body in JSON, e.g.:
 > `{
       "username" : "user.name",
+
+      "email"    : "myemail@protonmail.com",
+
+      "passwor"  : "supersecretpass123"
+
 > }`
 
 
