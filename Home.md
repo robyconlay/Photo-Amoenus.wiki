@@ -57,7 +57,6 @@ La modalità asincrona prevedeva invece il lavoro singolo di ogni componente, po
 ### Burndown Chart
 
 Link al file: https://docs.google.com/spreadsheets/d/1GxFDSm3fydGjpUUgv-KDpypE8i6qkxc6/edit#gid=226579500
-![](C:\Users\Marco\Downloads\chart.png)
 
 ### Backlog Grooming
 Durante la modalità sincrona del lavoro di gruppo si considerava se necessario una revisione del Backlog e delle User Stories. In alcuni casi, infatti, si è rivelato necessario suddividere una user story troppo impegnativa in termini di lavoro in due User Stories, in modo da alleggerire il carico di lavoro del componente in questione. Questo fattore è riuscito ad amalgamarsi con il suo opposto, cioè la necessità di rendere più "laboriosa" l'attività di un componente, che poteva aver trovato particolarmente agile lo sviluppo della User Story a lui assegnata. Il componente che, appunto, si rendeva conto di aver concluso più velocemente del previsto il suo compito, si è messo a disposizione del gruppo in modo da dare un concreto aiuto a chi invece stava faticando di più nel proprio assignment.
