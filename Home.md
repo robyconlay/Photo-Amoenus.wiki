@@ -61,6 +61,13 @@ Durante la modalità sincrona del lavoro di gruppo si considerava se necessario 
 Una fase importante all'interno del nostro progetto, riguardo il Backlog Grooming, è stata la necessità di priorizzare gli aspetti e le funzionalità legate alla parte back-end e, parallelamente, di trascurare maggiormente, solo per questo primo sprint, gli aspetti grafici e più legati al front-end, in modo da assicurare una struttura solida che prevedesse il funzionamento minimo dell'applicazione.
 
 ### How To Demo
+Per avviare il server e il nostro servizio in generale c'è bisogno innanzitutto di installare le dipendenze necessarie.
+Per fare ciò si può digitare nel terminale 
+`npm install`
+
+Alternativamente se non dovesse scaricare tutte le dipendenze necessarie bisognerà scaricarle manualmente con:
+`npm init
+npm install --save express`
 
 ### Sprint Retrospective
 In questo nostro primo sprint sono emersi dei punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e anche la volontà di tutti i membri del gruppo di essere disponibili. Infatti c'è da dire che la collaborazione è andata bene senza troppi intoppi, fattore anche favorito dal continuo confronto su Discord o altre app di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
