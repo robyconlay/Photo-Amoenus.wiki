@@ -71,9 +71,22 @@ Alternativamente se non dovesse scaricare tutte le dipendenze necessarie bisogne
 `npm init`
 
 `npm install --save express`
+
 `npm install --save mongoose`
+
 `npm install --save multer`
+
 `npm install --save nodemon`
+
+Successivamente per far partire il server bisognerà usare il comando
+
+`npm start` ?? 
+
+
+Per accedere alla homepage del servizio bisognerà cercare `localhost:8000`. 
+Per testare la parte di registrazione bisognerà fare delle chiamate POST tramite postman all'URL `localhost:8000/user/signup` con il body in JSON, e.g.:
+`{
+}`
 
 
 ### Sprint Retrospective
