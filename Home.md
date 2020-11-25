@@ -86,6 +86,8 @@ Successivamente per far partire il server bisognerà usare il comando
 
 
 Per accedere alla homepage del servizio bisognerà cercare `localhost:8000`. 
+Dalla homepage è possibile accedere alla bozza di pagina di login o di visualizzazione delle locations presenti all'interno del database.
+
 Per testare la parte di registrazione bisognerà fare delle chiamate POST tramite postman all'URL `localhost:8000/user/signup` con il body in JSON, e.g.:
 
 ```
@@ -96,10 +98,10 @@ Per testare la parte di registrazione bisognerà fare delle chiamate POST tramit
   }
 ```
 
-Se l'utente è già presente nel database verrà restituito l'errore 422 oppure se la creazione dell'utente dovesse fallire per altri motivi verrà resituito l'errore 500.
+Se l'utente è già presente nel database verrà restituito l'errore 422 oppure, se la creazione dell'utente dovesse fallire per altri motivi, verrà resituito l'errore 500.
 Invece se la registrazione avrà successo verrà restiuito il codice 201.
 
-Per testare la parte di login sarà necessario dover utilizzare di nuovo Postman con dandogli l'URL `localhost:8000/user/login` aggiungendo nuovamente nel body i parametri di accesso della registrazione, tranne l'username. E.g.:
+Per testare la parte di login sarà necessario utilizzare di nuovo Postman inserendo l'URL `localhost:8000/user/login` aggiungendo nuovamente nel body i parametri di accesso della registrazione, tranne l'username. E.g.:
 ```
   {
     "email"    : "myemail@protonmail.com",
