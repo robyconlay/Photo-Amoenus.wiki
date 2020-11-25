@@ -87,9 +87,9 @@ Dalla homepage è possibile accedere alla bozza di pagina di login o di ricerca 
 La pagina di login ha un campo di inserimento nome ed uno di inserimento password.
 La pagina di ricerca delle locations presenta la lista delle locations presenti all'interno del sistema e, cliccando su ciascuna di esse, si viene reindirizzati alla pagina contenente le specifiche di quel luogo. Qui è possibile anche valutare positivamente un determinato luogo. 
 
-Per testare la parte di aggiunta di una location bisognerà fare delle chiamate POST tramite postman all'URL `localhost:8000/user/locations`. Se si utilizza la codifica form-data, è possibile passare pure un'immagine caricata dal proprio computer. Un'idea più chiara di front-end di aggiunta di un luogo, anche se non ancora totalmente funzionante, è possibile visualizzarla alla pagina /addlocation.html.
+Per testare la parte di aggiunta di una location bisognerà fare delle chiamate POST tramite Postman all'URL `localhost:8000/user/locations`. Se si utilizza la codifica form-data, è possibile passare pure un'immagine caricata dal proprio computer. Un'idea più chiara di front-end di aggiunta di un luogo, anche se non ancora totalmente funzionante, è possibile visualizzarla alla pagina /addlocation.html.
 
-Per testare la parte di registrazione bisognerà fare delle chiamate POST tramite postman all'URL `localhost:8000/user/signup` con il body in JSON, e.g.:
+Per testare la parte di registrazione bisognerà fare delle chiamate POST tramite Postman all'URL `localhost:8000/user/signup` con il body in JSON, e.g.:
 
 ```
   {
@@ -99,8 +99,8 @@ Per testare la parte di registrazione bisognerà fare delle chiamate POST tramit
   }
 ```
 
-Se l'utente è già presente nel database verrà restituito l'errore 422 oppure, se la creazione dell'utente dovesse fallire per altri motivi, verrà resituito l'errore 500.
-Invece se la registrazione avrà successo verrà restiuito il codice 201.
+Se l'utente è già presente nel database verrà restituito l'errore 422 oppure, se la creazione dell'utente dovesse fallire per altri motivi, verrà restituito l'errore 500.
+Invece se la registrazione avrà successo verrà restituito il codice 201.
 Un'idea più chiara di front-end di aggiunta di un utente, anche se non ancora totalmente funzionante, è possibile visualizzarla alla pagina /registration.html.
 
 Per testare la parte di login sarà necessario utilizzare di nuovo Postman inserendo l'URL `localhost:8000/user/login` aggiungendo nuovamente nel body i parametri di accesso della registrazione, tranne l'username. E.g.:
@@ -118,10 +118,10 @@ Se si vuole osservare le prima soluzioni di implementazione front-end dei vari m
 Link al file: https://docs.google.com/spreadsheets/d/1cL0Hx-P6nptr4N_Ke6AZWWEDxtdBBmYa/edit#gid=1006706322
 
 ### Sprint Retrospective
-In questo nostro primo sprint sono emersi dei punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e anche la volontà di tutti i membri del gruppo di essere disponibili. Infatti c'è da dire che la collaborazione è andata bene senza troppi intoppi, fattore anche favorito dal continuo confronto su Discord o altre app di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
-Github è stato ovviamente fondamentale nella condivisione del codice e nonostante qualche problema iniziale, siamo riusciti a implementarlo in modo da migliorare la produttività.
-Uno dei problemi trovati durante questo sprint è il poco tempo dedicato al testing, quindi per il prossimo sprint bisognerà implementare il testing prima in modo da riuscire a fare il debugging con più comodità.
-In conclusione, è stato uno sprint sicuramente produttivo in quanto abbiamo raggiunto l'obiettivo di avere una base solida di backend per poterci dedicare alla parte di frontend in sprint futuri.
+In questo primo sprint sono emersi diversi punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e la volontà di tutti i componenti di rendersi disponibili alle principali necessità che emergevano. Infatti, la collaborazione è risultata positiva e priva di particolari intoppi, fattore anche favorito dal continuo confronto su Discord o altre piattaforme di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
+Github è risultato ovviamente fondamentale nella condivisione del codice e, nonostante qualche incomprensione iniziale, si è riusciti ad implementarlo, migliorando così la produttività del lavoro.
+Uno dei problemi trovati durante questo sprint si è rivelato essere il poco tempo dedicato al testing; per il prossimo Sprint sarà necessario implementare il testing prima, in modo da riuscire a fare il debugging con più comodità.
+In conclusione, lo Sprint è risultato sicuramente produttivo, in quanto si è raggiunto l'obiettivo di avere una base solida di back-end, così da potersi dedicare maggiormente alla parte di front-end in Sprint futuri.
 
 ## Documentazione
 ### Repository documentazione di node.js
