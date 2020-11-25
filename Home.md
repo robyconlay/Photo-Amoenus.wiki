@@ -67,7 +67,7 @@ Per fare ciò si può digitare nel terminale
 `npm install`
 
 Alternativamente se non dovesse scaricare tutte le dipendenze necessarie bisognerà scaricarle manualmente con:
-
+```
 `npm init`
 
 `npm install --save express`
@@ -77,7 +77,7 @@ Alternativamente se non dovesse scaricare tutte le dipendenze necessarie bisogne
 `npm install --save multer`
 
 `npm install --save nodemon`
-
+```
 Successivamente per far partire il server bisognerà usare il comando
 
 `npm start` ?? 
@@ -85,13 +85,12 @@ Successivamente per far partire il server bisognerà usare il comando
 
 Per accedere alla homepage del servizio bisognerà cercare `localhost:8000`. 
 Per testare la parte di registrazione bisognerà fare delle chiamate POST tramite postman all'URL `localhost:8000/user/signup` con il body in JSON, e.g.:
- e.g.:
+
 ```
   {
     "username" : "user.name",
     "email"    : "myemail@protonmail.com",
     "password"  : "supersecretpass123"
-
   }
 ```
 
