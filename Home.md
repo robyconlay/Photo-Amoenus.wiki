@@ -116,6 +116,7 @@ Se si vuole osservare le prima soluzioni di implementazione front-end dei vari m
 ### Testing
 
 Link al file: https://docs.google.com/spreadsheets/d/1cL0Hx-P6nptr4N_Ke6AZWWEDxtdBBmYa/edit#gid=1006706322
+Link heroku: https://photo-amoenus.herokuapp.com/
 
 ### Sprint Retrospective
 In questo primo sprint sono emersi diversi punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e la volontà di tutti i componenti di rendersi disponibili alle principali necessità che emergevano. Infatti, la collaborazione è risultata positiva e priva di particolari intoppi, fattore anche favorito dal continuo confronto su Discord o altre piattaforme di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
