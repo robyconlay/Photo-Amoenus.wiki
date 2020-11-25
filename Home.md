@@ -94,6 +94,18 @@ Per testare la parte di registrazione bisognerà fare delle chiamate POST tramit
   }
 ```
 
+Se l'utente è già presente nel database verrà restituito l'errore 422 oppure se la creazione dell'utente dovesse fallire per altri motivi verrà resituito l'errore 500.
+Invece se la registrazione avrà successo verrà restiuito il codice 201.
+
+Per testare la parte di login sarà necessario dover utilizzare di nuovo Postman con dandogli l'URL `localhost:8000/user/login` aggiungendo nuovamente nel body i parametri di accesso della registrazione, tranne l'username. E.g.:
+```
+  {
+    "email"    : "myemail@protonmail.com",
+    "password"  : "supersecretpass123"
+  }
+```
+
+
 
 ### Sprint Retrospective
 In questo nostro primo sprint sono emersi dei punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e anche la volontà di tutti i membri del gruppo di essere disponibili. Infatti c'è da dire che la collaborazione è andata bene senza troppi intoppi, fattore anche favorito dal continuo confronto su Discord o altre app di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
