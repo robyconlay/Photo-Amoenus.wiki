@@ -52,6 +52,9 @@ La parte di front-end è stata meno sviluppata, poichè considerata parte integr
 https://docs.google.com/spreadsheets/d/1fWl5HTTk-kpKAbVN-4UY3hRSt0ySqcz3_Jre_l53v-s/
 
 ### Dinamiche di gruppo
+Il lavoro di gruppo si è svolto attraverso due modalità principali: sincrona e asincrona.
+La modalità sincrona prevedeva la presenza contemporanea di tutti i partecipanti all'interno della piattaforma Discord per poter confrontare a voce quali erano stati i progressi giornalieri di ogni componente, chiedere vicendevolmente chiarimenti sul lavoro svolto e, se necessario, suggerimenti per il proseguimento. Durante la modalità sincrona ogni componente, dopo la fase di confronto, ha proceduto al lavoro all'interno del suo branch, creando una pull request nel momento in cui questo fosse da considerarsi terminato.
+La modalità asincrona prevedeva invece il lavoro singolo di ogni componente, portato avanti in un momento generico, quindi non accordato con il gruppo nel corso della giornata. Questi momenti sono stati dedicati all'approfondimento di argomenti specifici ad ogni funzione implementata in modo da aumentare la comprensione per ogni frame del progetto. Anche in questo caso, il componente che produceva una pull request all'interno della repository di github era tenuto ad avvertire il resto del gruppo per mantenere aggiornati sulle modifiche.
 
 ### Burndown Chart
 
