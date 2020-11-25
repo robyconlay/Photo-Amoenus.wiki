@@ -16,13 +16,13 @@ ID gruppo: 26
 * plimp-speck (Davide Vinciguerra) - 201616
 
 ### Architettura e organizzazione repository
-All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' contenent i riferimenti ad altre pagine .js facenti parte del progetto, il file 'nodemon.json' contenente le principali impostazioni del nostro Database e le cartelle: 'lib', 'static' e 'node_modules'. Di quest'ultima non approfondiremo il contenuto.
+All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' incaricato di avviare il server e, successivamente, l'applicazione stessa, il file 'nodemon.json' contenente le principali variabili di ambiente (legate quindi al Database, al server...) e le cartelle: 'lib', 'static' e 'node_modules'. Di quest'ultima non approfondiremo il contenuto.
 La cartella 'lib' contiene una cartella 'models' e tre file di tipo .js:
 * app.js
 * locations.js
 * registration.js
 
-Il primo file 'app' funge da middleware per le varie parti del progetto, mentre 'locations' e 'registration' contengono le principali funzioni svolte dal sistema, legate appunto ai luoghi ed agli utenti. Nella cartella 'models' invece sono contenuti i modelli delle strutture dati che vengono salvate nel Database (anche qui, il luogo e l'utente).
+Il primo file 'app' funge da middleware per le varie parti del progetto, mentre 'locations' e 'registration' contengono le gestioni delle routes, legate appunto ai luoghi ed agli utenti. Nella cartella 'models' invece sono contenuti i modelli delle strutture dati che vengono salvate nel Database (anche qui, il luogo e l'utente).
 La cartella 'static' contiene invece i file .html "statici" facenti parte della parte front-end del progetto. Ad essi si aggiunge un unico file di tipo .js all'interno del quale sono specificate le varie funzioni di script utilizzate dalle pagine .html stesse.
 
 ### Strategia di branching
@@ -33,18 +33,16 @@ Il primo Sprint potrà considerarsi concluso nel momento in cui:
 * l'utente avrà la possibilità di crearsi un suo profilo all'interno del sistema
 * l'utente sarà in grado di effettuare un'azione di login e, analogamente, di logout
 * l'utente verrà accolto da una pagina Home dalla quale accedere alle maggiori funzionalità del sistema
-* l'utente potrà visionare l'elenco dei luoghi presenti nel sistema e ordinarli in base a specifiche scelte
+* l'utente potrà visionare l'elenco dei luoghi presenti nel sistema e filtrare i luoghi stessi
 * l'utente potrà aprire uno dei luoghi a disposizione e visionarne le specifiche caratteristiche (nome, città, indirizzo, breve descrizione, categoria, 
-  numero di "like")
-* sarà disponibile il pulsante del "like" in modo da poter valutare positivamente un luogo
-* l'utente potrà riportare locations non pertinenti attraverso un pulsante di segnalazione
+  numero di "like") sotto forma di dato json
 * l'utente avrà la possibilità di creare un nuovo luogo ed inserirlo all'interno del sistema
 * l'utente, creando un nuovo luogo, avrà la possibilità di inserirci, oltre al nome e all'indirizzo in cui esso si trova, una breve descrizione ed 
   un'immagine rappresentativa del luogo stesso
 
 ## Sprint 1
 ### Sprint Goals
-Nel corso di questo primo Sprint l'obiettivo del gruppo è stato quello di fornire una base solida dei vari metodi back-end del proprio progetto. Permettere quindi all'utente di utilizzare metodi quali 'get', 'post', 'patch' e 'delete' senza creare conflitti all'interno del Database. Si è quindi puntato ad implementare le principali funzioni di login e registrazione per un utente, con relativa aggiunta all'interno del Database, come anche di luoghi, compresi di specifiche. I luoghi possono essere richiamati tutti assieme, all'interno della pagina di ricerca, oppure è possibile visualizzarne le informazioni di un luogo singolo, identificato attraverso il suo id. 
+Nel corso di questo primo Sprint l'obiettivo del gruppo è stato quello di fornire una base solida dei vari metodi back-end del proprio progetto. Permettere quindi all'utente di utilizzare metodi quali 'get', 'post', e 'delete' senza creare conflitti all'interno del Database. Si è quindi puntato ad implementare le principali funzioni di login e registrazione per un utente, con relativa aggiunta all'interno del Database, come anche di luoghi, compresi di specifiche. I luoghi possono essere richiamati tutti assieme, all'interno della pagina di ricerca, oppure è possibile visualizzarne le informazioni di un luogo singolo, identificato attraverso il suo id. 
 La parte di front-end è stata meno sviluppata, poichè considerata parte integrante del secondo sprint, per questo motivo ne è stata implementata solo una parte minimale necessaria a mostrare attraverso il browser il funzionamento del sistema. 
 
 ### Sprint Planning
