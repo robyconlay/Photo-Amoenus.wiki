@@ -110,7 +110,9 @@ Per testare la parte di login sarà necessario utilizzare di nuovo Postman inser
   }
 ```
 
+### Testing
 
+Link al file: https://docs.google.com/spreadsheets/d/1cL0Hx-P6nptr4N_Ke6AZWWEDxtdBBmYa/edit#gid=1006706322
 
 ### Sprint Retrospective
 In questo nostro primo sprint sono emersi dei punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e anche la volontà di tutti i membri del gruppo di essere disponibili. Infatti c'è da dire che la collaborazione è andata bene senza troppi intoppi, fattore anche favorito dal continuo confronto su Discord o altre app di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
