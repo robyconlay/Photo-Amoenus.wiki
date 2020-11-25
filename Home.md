@@ -68,9 +68,12 @@ Per fare ciò si può digitare nel terminale
 
 Alternativamente se non dovesse scaricare tutte le dipendenze necessarie bisognerà scaricarle manualmente con:
 
-`npm init
+`npm init`
 
-npm install --save express`
+`npm install --save express`
+`npm install --save mongoose`
+`npm install --save multer`
+`npm install --save nodemon`
 
 
 ### Sprint Retrospective
