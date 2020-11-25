@@ -64,30 +64,30 @@ Durante la modalità sincrona del lavoro di gruppo si considerava se necessario 
 Una fase importante all'interno del nostro progetto, riguardo il Backlog Grooming, è stata la necessità di priorizzare gli aspetti e le funzionalità legate alla parte back-end e, parallelamente, di trascurare maggiormente, solo per questo primo sprint, gli aspetti grafici e più legati al front-end, in modo da assicurare una struttura solida che prevedesse il funzionamento minimo dell'applicazione.
 
 ### How To Demo
+IMPORTANTE: Se si scarica il file .zip della repository ricordarsi di eliminare il file 'package-lock.json' prima di iniziare.
+
 Per avviare il server e il nostro servizio in generale c'è bisogno innanzitutto di installare le dipendenze necessarie.
 Per fare ciò si può digitare nel terminale 
 
-`npm install`
+`npm install` (il comando può richiedere qualche minuto per l'esecuzione)
 
-Alternativamente se non dovesse scaricare tutte le dipendenze necessarie bisognerà scaricarle manualmente con:
-```
-npm init
+Alternativamente, se non dovesse scaricare tutte le dipendenze necessarie aggiungere da terminale il comando:
 
-npm install --save express
+`npm install --save jsonwebtoken
 
-npm install --save mongoose
+Successivamente per far partire il server utilizzare il comando:
 
-npm install --save multer
+`npm start`
 
-npm install --save nodemon
-```
-Successivamente per far partire il server bisognerà usare il comando
+Così fatto, si potrà accedere alla homepage del servizio aprendo un browser ed inserendo il seguente URL: 
 
-`npm start` ?? 
+`localhost:8000`
 
+Dalla homepage è possibile accedere alla bozza di pagina di login o di ricerca delle locations presenti all'interno del database.
+La pagina di login ha un campo di inserimento nome ed uno di inserimento password.
+La pagina di ricerca delle locations presenta la lista delle locations presenti all'interno del sistema e, cliccando su ciascuna di esse, si viene reindirizzati alla pagina contenente le specifiche di quel luogo. Qui è possibile anche valutare positivamente un determinato luogo. 
 
-Per accedere alla homepage del servizio bisognerà cercare `localhost:8000`. 
-Dalla homepage è possibile accedere alla bozza di pagina di login o di visualizzazione delle locations presenti all'interno del database.
+Per testare la parte di aggiunta di una location bisognerà fare delle chiamate POST tramite postman all'URL `localhost:8000/user/locations`. Se si utilizza la codifica form-data, è possibile passare pure un'immagine caricata dal proprio computer. Un'idea più chiara di front-end di aggiunta di un luogo, anche se non ancora totalmente funzionante, è possibile visualizzarla alla pagina /addlocation.html.
 
 Per testare la parte di registrazione bisognerà fare delle chiamate POST tramite postman all'URL `localhost:8000/user/signup` con il body in JSON, e.g.:
 
@@ -101,6 +101,7 @@ Per testare la parte di registrazione bisognerà fare delle chiamate POST tramit
 
 Se l'utente è già presente nel database verrà restituito l'errore 422 oppure, se la creazione dell'utente dovesse fallire per altri motivi, verrà resituito l'errore 500.
 Invece se la registrazione avrà successo verrà restiuito il codice 201.
+Un'idea più chiara di front-end di aggiunta di un utente, anche se non ancora totalmente funzionante, è possibile visualizzarla alla pagina /registration.html.
 
 Per testare la parte di login sarà necessario utilizzare di nuovo Postman inserendo l'URL `localhost:8000/user/login` aggiungendo nuovamente nel body i parametri di accesso della registrazione, tranne l'username. E.g.:
 ```
@@ -109,6 +110,8 @@ Per testare la parte di login sarà necessario utilizzare di nuovo Postman inser
     "password"  : "supersecretpass123"
   }
 ```
+
+Se si vuole osservare le prima soluzioni di implementazione front-end dei vari metodi, è possibile aprire le varie pagine html presenti all'interno della cartella 'static'.
 
 ### Testing
 
