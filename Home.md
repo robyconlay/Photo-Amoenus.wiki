@@ -3,6 +3,8 @@
 ## Parte Introduttiva
 
 ### Link repository
+![](https://travis-ci.com/robyconlay-uni/Photo-Amoenus.svg?token=fvKtL7ZqYB3fRRxzP5pT&branch=main)
+
 https://github.com/robyconlay-uni/Photo-Amoenus
 
 ### Info membri
