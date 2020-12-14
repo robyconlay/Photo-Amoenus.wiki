@@ -18,29 +18,44 @@ ID gruppo: 26
 * plimp-speck (Davide Vinciguerra) - 201616
 
 ### Architettura e organizzazione repository
-All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' incaricato di avviare il server e, successivamente, l'applicazione stessa, il file 'nodemon.json' contenente le principali variabili di ambiente (legate quindi al Database, al server...) e le cartelle: 'lib', 'static' e 'node_modules'. Di quest'ultima non approfondiremo il contenuto.
-La cartella 'lib' contiene una cartella 'models' e tre file di tipo .js:
-* app.js
-* locations.js
-* registration.js
+All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' incaricato di avviare il server e, successivamente, l'applicazione stessa, il file 'nodemon.json' contenente le principali variabili di ambiente (legate quindi al Database, al server...), il file jest.config utile alla fase di testing, il file .env per l'autenticazione e le cartelle: 'coverage', 'img', 'lib', 'node_modules', 'static' e 'uploads'. Di 'coverage' e 'node_modules' non approfondiremo il contenuto.
+La cartella 'img' contiene le immagini legate al nostro sito (ad esempio il logo).
+La cartella 'lib' contiene una cartella 'models' (con gli schemi delle varie strutture dati presenti nel Database cioè User, Location, Report, Favourite e Image), una cartella 'middleware' (contenente il file authentication, necessario per diverse azioni nel sistema) ed i file di tipo .js che rappresentano le principali funzionalità del nostro sistema ed i relativi file di testing.
+* 'app' funge da middleware per le varie parti del progetto; 
+* 'checkReports' consente di visualizzare tutti i report fatti fino a quel momento, l'utente che l'ha inserito e la motivazione;
+* 'favourites', 'locations', 'registration' e 'report' contengono le gestioni delle routes, legate appunto ai preferiti, ai luoghi, agli utenti ed ai report. All'interno di esse sono specificate le principali API, quindi le funzioni di get, post, patch o delete. In alcune sono presenti tutte queste API mentre in altre solo una parte di esse;
+* i relativi file '.test.js' all'interno dei quali si preparano i test atti a verificare la funzionalità delle principali API della nostra applicazione (si veda sezione 'Testing' all'interno di 'Sprint 2' per approfondimenti).
 
-Il primo file 'app' funge da middleware per le varie parti del progetto, mentre 'locations' e 'registration' contengono le gestioni delle routes, legate appunto ai luoghi ed agli utenti. Nella cartella 'models' invece sono contenuti i modelli delle strutture dati che vengono salvate nel Database (anche qui, il luogo e l'utente).
-La cartella 'static' contiene invece i file .html "statici" facenti parte della parte front-end del progetto. Ad essi si aggiunge un unico file di tipo .js all'interno del quale sono specificate le varie funzioni di script utilizzate dalle pagine .html stesse.
+La cartella 'static' contiene invece i file .html "statici" facenti parte della parte front-end del progetto. Ad essi si aggiunge un unico file di tipo .js ('script.js') all'interno del quale sono specificate le varie funzioni di script utilizzate dalle pagine .html stesse.
+La cartella 'uploads' è necessaria per salvare le immagini che l'utente caricherà all'interno del sistema nel momento di aggiunta di una location.
 
 ### Strategia di branching
-Durante questo primo Sprint il gruppo ha optato per utilizzare la strategia del "Feature Branch Workflow".
+Durante il primo Sprint il gruppo ha optato per utilizzare la strategia del "Feature Branch Workflow".
 
 ### Definition of done
 Il primo Sprint potrà considerarsi concluso nel momento in cui:
 * l'utente avrà la possibilità di crearsi un suo profilo all'interno del sistema
 * l'utente sarà in grado di effettuare un'azione di login e, analogamente, di logout
 * l'utente verrà accolto da una pagina Home dalla quale accedere alle maggiori funzionalità del sistema
-* l'utente potrà visionare l'elenco dei luoghi presenti nel sistema e filtrare i luoghi stessi
+* l'utente potrà visionare l'elenco dei luoghi presenti nel sistema
 * l'utente potrà aprire uno dei luoghi a disposizione e visionarne le specifiche caratteristiche (nome, città, indirizzo, breve descrizione, categoria, 
   numero di "like") sotto forma di dato json
 * l'utente avrà la possibilità di creare un nuovo luogo ed inserirlo all'interno del sistema
 * l'utente, creando un nuovo luogo, avrà la possibilità di inserirci, oltre al nome e all'indirizzo in cui esso si trova, una breve descrizione ed 
   un'immagine rappresentativa del luogo stesso
+Il secondo Sprint potrà considerarsi concluso nel momento in cui:
+* l'utente avrà la possibilità di creare tramite browser un suo profilo all'interno del sistema, perciò di registrarsi
+* l'utente sarà in grado di effettuare tramite browser un'azione di login e, analogamente, di logout
+* l'utente verrà accolto da una pagina Home, graficamente apprezzabile, dalla quale accedere alle maggiori funzionalità del sistema
+* l'utente potrà visionare l'elenco dei luoghi presenti nel sistema e filtrare i luoghi stessi secondo i criteri di 'Città', 'Categoria' e 'Raggiungibilità'
+* l'utente potrà ordinare l'elenco dei luoghi visualizzati secondo i criteri alfabetici (A-Z oppure Z-A) oppure di aggiunta del luogo stesso (più recente oppure meno recente)
+* l'utente potrà aprire uno dei luoghi a disposizione e visionarne le specifiche caratteristiche (nome, posizione, città, breve descrizione, categoria, raggiungibilità, immagine, descrizione dell'immagine, orario dello scatto, data dello scatto e numero di "like") all'interno di una pagina graficamente apprezzabile
+* l'utente avrà la possibilità di aggiungere una location al suo elenco dei Preferiti
+* l'utente avrà la possibilità di indicare che un luogo gli è piaciuto o gli è stato utile
+* l'utente avrà la possibilità di creare un report riguardo ad un'immagine per motivi di immagine inappropriata, informazioni sbagliate sulla location o violazione della privacy
+* l'utente avrà la possibilità di creare un nuovo luogo ed inserirlo all'interno del sistema attraverso il browser, in una pagina graficamente apprezzabile
+* l'utente, creando un nuovo luogo, avrà la possibilità di caricare all'interno del sistema un'immagine rappresentativa del luogo stesso
+* l'utente avrà la possibilità di tornare alla HomePage da qualunque punto del sistema si trovi, attraverso un pulsante rappresentante il logo dell'applicazione
 
 ## Sprint 1
 ### Sprint Goals
@@ -115,17 +130,80 @@ Per testare la parte di login sarà necessario utilizzare di nuovo Postman inser
 
 Se si vuole osservare le prima soluzioni di implementazione front-end dei vari metodi, è possibile aprire le varie pagine html presenti all'interno della cartella 'static'.
 
-### Testing
-
-Link al file: https://docs.google.com/spreadsheets/d/1cL0Hx-P6nptr4N_Ke6AZWWEDxtdBBmYa/edit#gid=1006706322\
-
-Link heroku: https://photo-amoenus.herokuapp.com/ (parziale)
-
 ### Sprint Retrospective
 In questo primo sprint sono emersi diversi punti di forza del gruppo quali l'abilità di suddividersi il lavoro equamente e la volontà di tutti i componenti di rendersi disponibili alle principali necessità che emergevano. Infatti, la collaborazione è risultata positiva e priva di particolari intoppi, fattore anche favorito dal continuo confronto su Discord o altre piattaforme di messaggistica, soprattutto negli ultimi giorni dello Sprint. 
 Github è risultato ovviamente fondamentale nella condivisione del codice e, nonostante qualche incomprensione iniziale, si è riusciti ad implementarlo, migliorando così la produttività del lavoro.
 Uno dei problemi trovati durante questo sprint si è rivelato essere il poco tempo dedicato al testing; per il prossimo Sprint sarà necessario implementare il testing prima, in modo da riuscire a fare il debugging con più comodità.
 In conclusione, lo Sprint è risultato sicuramente produttivo, in quanto si è raggiunto l'obiettivo di avere una base solida di back-end, così da potersi dedicare maggiormente alla parte di front-end in Sprint futuri.
+
+## Sprint 2
+### Sprint Goals
+Nel corso di questo secondo Sprint l'obiettivo del gruppo è stato quello di rendere ancora più stabile la parte back-end del progetto, e implementare diversi aspetti legati al front-end. Altro punto focale  di questo sprint è sicuramente stata la parte dedicata al testing delle principali API, in modo da rendere maggiormente affidabile il funzionamento del programma e risolvere eventuali anomalie poco chiare.
+Si sono quindi implementate diverse funzioni 'secondarie' del programma, quali la possibilità di creare un report legato ad una determinata immagine (o location) e di aggiungere un luogo ai propri preferiti, oltre che di visualizzare i preferiti stessi.
+Come si diceva, si è migliorata anche la parte relativa al front-end, conferendo al sito stesso una presentazione più gradevole e user friendly, in modo da risultare maggiormente utilizzabile in modalità client. 
+
+### Sprint Planning
+#### Link allo Sprint Backlog #1
+https://docs.google.com/spreadsheets/d/1ofzVhWGJhy1vRpd5BaiphX_jICt8VJOd5XJSfn2kl8o/
+
+### Dinamiche di gruppo
+Anche durante questo sprint le dinamiche di gruppo non sono variate molto rispetto al primo. Il lavoro ha continuato a svolgersi attraverso due modalità principali: sincrona e asincrona.
+La modalità sincrona prevedeva la presenza contemporanea di tutti i partecipanti all'interno della piattaforma Discord per poter confrontare a voce quali erano stati i progressi giornalieri di ogni componente, chiedere vicendevolmente chiarimenti sul lavoro svolto e, se necessario, suggerimenti per il proseguimento. Durante la modalità sincrona ogni componente, dopo la fase di confronto, ha proceduto al lavoro all'interno del suo branch, creando una pull request nel momento in cui questo fosse da considerarsi terminato.
+La modalità asincrona prevedeva invece il lavoro singolo di ogni componente, portato avanti in un momento generico, quindi non accordato con il gruppo nel corso della giornata. Questi momenti sono stati dedicati all'approfondimento di argomenti specifici ad ogni funzione implementata in modo da aumentare la comprensione per ogni frame del progetto. Anche in questo caso, il componente che produceva una pull request all'interno della repository di github era tenuto ad avvertire il resto del gruppo per mantenere aggiornati sulle modifiche.
+Non si sono mai palesate difficoltà nel dialogo di gruppo o fraintendimenti gravi, lo spirito di lavoro si è sempre basato sul confronto, l'efficienza e il raggiungimento di un obiettivo comune.
+
+### Burndown Chart
+
+Link al file: 
+
+![]()
+### Backlog Grooming
+Dall'esperienza maturata durante il primo sprint, all'inizio di questa seconda parte, si è cercato di assegnare carichi di lavoro più equilibrati ai vari componenti. Non è stata necessaria una revisione delle User Stories, quanto più è stato invece di aiuto il fatto che alcuni componenti abbiano trovato relativamente poche difficoltà nello svolgere i loro compiti, e siano così subentrati a supporto di coloro che invece stavano impiegando più tempo nel risolvimento di varie problematiche.
+Si sono rivelati molto importanti, ad esempio, i supporti in un secondo momento per quel che concerne la parte di testing del programma e di creazione a livello front-end, che si è rivelato essere un lavoro parecchio impegnativo e protratto nel tempo. Sono avvenute spesso situazioni di confronto ad esempio in coppie, per risolvere una determinata problematica.
+
+### How To Demo
+Per avviare il server e il nostro servizio in generale si dovrà innanzitutto di installare le dipendenze necessarie.
+Per fare ciò si può digitare nel terminale 
+
+`npm install` (il comando può richiedere qualche minuto per l'esecuzione)
+
+Alternativamente, se non dovesse scaricare tutte le dipendenze necessarie, aggiungere da terminale il comando:
+
+`npm install --save jsonwebtoken
+
+Successivamente per far partire il server utilizzare il comando:
+
+`npm start`
+
+Così fatto, si potrà accedere alla homepage del servizio aprendo un browser ed inserendo il seguente URL: 
+
+`localhost:8000`
+
+Dalla homepage, al primo accesso, è possibile accedere alle seguenti funzionalità del sito:
+* SEARCH, per ricercare i luoghi già presenti nel sistema
+* LOGIN, per autenticarsi nel caso in cui si possieda già un account all'interno del sistema
+* REGISTRATION, per crearsi un account utente all'interno del sistema
+* PREFERITI, per visionare i propri preferiti (vuoti in caso di utente non loggato)
+
+Nel momento in cui ci si registra, viene successivamente richieste di autenticarsi e, una volta fatto, alla HomePage si aggiungono le funzionalità:
+* ADD LOCATION, per aggiungere un luogo all'interno del sistema
+* LOGOUT, per uscire dall'autenticazione nel sistema
+
+La pagina REGISTRATION richiede uno username, un email e una password, da inserire due volte per confermarne la correttezza.
+La pagina LOGIN ha un campo di inserimento email ed uno di inserimento password.
+La pagina SEARCH presenta la lista delle locations presenti all'interno del sistema, dove l'utente ha la possibilità di visualizzare l'ordine secondo diversi criteri o applicare dei filtri di visualizzazione. Premendo su una delle locations presenti, si viene renindirizzati alla pagina della location stessa, dove è possibile anche valutare positivamente il luogo, aggiungerlo alla lista dei propri preferiti e segnalarne un report (in cui va specificata la motivazione). 
+La pagina PREFERITI mostra un elenco dei luoghi aggiunti ai propri preferiti, cliccando su ognuno dei quali si viene reindirizzati alla pagina del luogo stesso.
+La pagina ADD LOCATION permette di aggiungere una nuova location all'interno del sistema. Richiede l'upload di un'immagine e l'inserimento di tutti i campi necessari (legati al luogo, all'immagine e alla raggiungibilità).
+
+In tutte le pagine è presente il logo della nostra applicazione che, se premuto, permette di fare ritorno alla HomePage.
+
+### Testing
+
+Link al file: https://docs.google.com/spreadsheets/d/1cL0Hx-P6nptr4N_Ke6AZWWEDxtdBBmYa/
+
+### Sprint Retrospective
+In questo secondo sprint si è cercato di fare tesoro degli errori maturati durante il primo, per questo motivo, come precedentemente detto, si è cercato di snellire il lavoro di ogni componente in modo che si potesse avere la certezza di portare a termine quanto previsto, ed eventualmente valutare in un secondo momento funzionalità in più da poter essere implementate.
+Quanto si pensava di essere in grado di fare è stato completamente soddisfatto, anche oltre le iniziali aspettative, con la consapevolezza che, con maggior tempo a disposizione e qualche conoscenza tecnica in più si sarebbe potuti arrivare a creare un servizio completo sotto tutti i suoi aspetti, che già in questo momento può risultare usufruibile a chiunque desideri.
 
 ## Documentazione
 ### Repository documentazione di node.js
