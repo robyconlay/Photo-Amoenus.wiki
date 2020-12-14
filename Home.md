@@ -43,6 +43,7 @@ Il primo Sprint potrà considerarsi concluso nel momento in cui:
 * l'utente avrà la possibilità di creare un nuovo luogo ed inserirlo all'interno del sistema
 * l'utente, creando un nuovo luogo, avrà la possibilità di inserirci, oltre al nome e all'indirizzo in cui esso si trova, una breve descrizione ed 
   un'immagine rappresentativa del luogo stesso
+
 Il secondo Sprint potrà considerarsi concluso nel momento in cui:
 * l'utente avrà la possibilità di creare tramite browser un suo profilo all'interno del sistema, perciò di registrarsi
 * l'utente sarà in grado di effettuare tramite browser un'azione di login e, analogamente, di logout
