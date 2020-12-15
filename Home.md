@@ -16,21 +16,19 @@ ID gruppo: 26
 * plimp-speck (Davide Vinciguerra) - 201616
 
 ### Architettura e organizzazione repository
-All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' incaricato di avviare il server e, successivamente, l'applicazione stessa, il file 'nodemon.json' contenente le principali variabili di ambiente (legate quindi al Database, al server...), il file jest.config utile alla fase di testing, il file .env per l'autenticazione e le cartelle: 'coverage', 'img', 'lib', 'node_modules', 'static' e 'uploads'. Di 'coverage' e 'node_modules' non approfondiremo il contenuto.
-La cartella 'img' contiene le immagini legate al nostro sito (ad esempio il logo).
+All'interno della repository troviamo come prima visualizzazione alcuni file tra cui la documentazione API del progetto fin qui svolto, il file 'index.js' incaricato di avviare il server e, successivamente, l'applicazione stessa, il file 'nodemon.json' contenente le principali variabili di ambiente (legate quindi al Database, al server...), il file jest.config utile alla fase di testing, il file .env per l'autenticazione e le cartelle: 'lib', 'static' e 'uploads'.
 La cartella 'lib' contiene una cartella 'models' (con gli schemi delle varie strutture dati presenti nel Database cioè User, Location, Report, Favourite e Image), una cartella 'middleware' (contenente il file authentication, necessario per diverse azioni nel sistema) ed i file di tipo .js che rappresentano le principali funzionalità del nostro sistema ed i relativi file di testing.
 * 'app' funge da middleware per le varie parti del progetto; 
-* 'checkReports' consente di visualizzare tutti i report fatti fino a quel momento, l'utente che l'ha inserito e la motivazione;
-* 'favourites', 'locations', 'registration' e 'report' contengono le gestioni delle routes, legate appunto ai preferiti, ai luoghi, agli utenti ed ai report. All'interno di esse sono specificate le principali API, quindi le funzioni di get, post, patch o delete. In alcune sono presenti tutte queste API mentre in altre solo una parte di esse;
+* 'favourites', 'locations', 'registration', 'report' e 'checkReports' contengono le gestioni delle routes, legate appunto ai preferiti, ai luoghi, agli utenti ed ai report. All'interno di esse sono specificate le principali API, quindi le funzioni di get, post, patch o delete. In alcune sono presenti tutte queste API mentre in altre solo una parte di esse;
 * i relativi file '.test.js' all'interno dei quali si preparano i test atti a verificare la funzionalità delle principali API della nostra applicazione (si veda sezione 'Testing' all'interno di 'Sprint 2' per approfondimenti).
 
 La cartella 'static' contiene invece i file .html "statici" facenti parte della parte front-end del progetto. Ad essi si aggiunge un unico file di tipo .js ('script.js') all'interno del quale sono specificate le varie funzioni di script utilizzate dalle pagine .html stesse.
-La cartella 'uploads' è necessaria per salvare le immagini che l'utente caricherà all'interno del sistema nel momento di aggiunta di una location.
+La cartella 'uploads' è necessaria per eseguire un backup delle immagini che l'utente caricherà all'interno del sistema nel momento di aggiunta di una location, che saranno caricate all'interno del database.
 
 ### Strategia di branching
 Durante il primo Sprint il gruppo ha optato per utilizzare la strategia del "Feature Branch Workflow".
 Durante il secondo, invece, si sono utilizzate due modalità differenti in due momenti diversi del lavoro. Infatti in un primo momento, finchè la necessità era quella di implementare funzioni di una certa rilevanza all'interno del progetto, si è proseguiti sulla via del "Feature Branch Workflow", in modo che ogni componente potesse lavorare su di un proprio branch, fino al momento della merge con il branch "development".
-Successivamente invece, quando si è trattato di apportare solamente "migliorie" all'interno del progetto, si è deciso di comune accordo di passare ad una strategia di "Centralized Workflow", utilizzando lo stesso branch "development" come possibile simulazione del branch "Main". "Main" è stato infine costruito nel momento in cui il branch "development" è risultato completo e funzionante in tutti i suoi aspetti.
+Successivamente invece, quando si è trattato di apportare solamente "migliorie" all'interno del progetto, si è deciso di comune accordo di passare ad una strategia di "Centralized Workflow", utilizzando lo stesso branch "development" come possibile simulazione del branch "Main". "Main" è stato infine aggiornato nel momento in cui il branch "development" è risultato completo e funzionante in tutti i suoi aspetti.
 
 ### Definition of done
 Il primo Sprint potrà considerarsi concluso nel momento in cui:
@@ -49,10 +47,10 @@ Il secondo Sprint potrà considerarsi concluso nel momento in cui:
 * l'utente sarà in grado di effettuare tramite browser un'azione di login e, analogamente, di logout
 * l'utente verrà accolto da una pagina Home, graficamente apprezzabile, dalla quale accedere alle maggiori funzionalità del sistema
 * l'utente potrà visionare l'elenco dei luoghi presenti nel sistema e filtrare i luoghi stessi secondo i criteri di 'Città', 'Categoria' e 'Raggiungibilità'
-* l'utente potrà ordinare l'elenco dei luoghi visualizzati secondo i criteri alfabetici (A-Z oppure Z-A) oppure di aggiunta del luogo stesso (più recente oppure meno recente)
+* l'utente potrà ordinare l'elenco dei luoghi visualizzati secondo i criteri alfabetici (A-Z oppure Z-A) oppure di data dello scatto presente nel luogo stesso (più recente oppure meno recente)
 * l'utente potrà aprire uno dei luoghi a disposizione e visionarne le specifiche caratteristiche (nome, posizione, città, breve descrizione, categoria, raggiungibilità, immagine, descrizione dell'immagine, orario dello scatto, data dello scatto e numero di "like") all'interno di una pagina graficamente apprezzabile
 * l'utente avrà la possibilità di aggiungere una location al suo elenco dei Preferiti
-* l'utente avrà la possibilità di indicare che un luogo gli è piaciuto o gli è stato utile
+* l'utente avrà la possibilità di indicare se un luogo gli è piaciuto o gli è stato utile
 * l'utente avrà la possibilità di creare un report riguardo ad un'immagine per motivi di immagine inappropriata, informazioni sbagliate sulla location o violazione della privacy
 * l'utente avrà la possibilità di creare un nuovo luogo ed inserirlo all'interno del sistema attraverso il browser, in una pagina graficamente apprezzabile
 * l'utente, creando un nuovo luogo, avrà la possibilità di caricare all'interno del sistema un'immagine rappresentativa del luogo stesso
@@ -82,7 +80,7 @@ Link al file: https://docs.google.com/spreadsheets/d/1GxFDSm3fydGjpUUgv-KDpypE8i
 Durante la modalità sincrona del lavoro di gruppo si considerava se necessario una revisione del Backlog e delle User Stories. In alcuni casi, infatti, si è rivelato necessario suddividere una user story troppo impegnativa in termini di lavoro in due User Stories, in modo da alleggerire il carico di lavoro del componente in questione. Questo fattore è riuscito ad amalgamarsi con il suo opposto, cioè la necessità di rendere più "laboriosa" l'attività di un componente, che poteva aver trovato particolarmente agile lo sviluppo della User Story a lui assegnata. Il componente che, appunto, si rendeva conto di aver concluso più velocemente del previsto il suo compito, si è messo a disposizione del gruppo in modo da dare un concreto aiuto a chi invece stava faticando di più nel proprio assignment.
 Una fase importante all'interno del nostro progetto, riguardo il Backlog Grooming, è stata la necessità di priorizzare gli aspetti e le funzionalità legate alla parte back-end e, parallelamente, di trascurare maggiormente, solo per questo primo sprint, gli aspetti grafici e più legati al front-end, in modo da assicurare una struttura solida che prevedesse il funzionamento minimo dell'applicazione.
 
-### How To Demo
+### How To Demo (Old Version)
 IMPORTANTE: Se si scarica il file .zip della repository ricordarsi di eliminare il file 'package-lock.json' prima di iniziare.
 
 Per avviare il server e il nostro servizio in generale c'è bisogno innanzitutto di installare le dipendenze necessarie.
@@ -254,5 +252,7 @@ https://www.tutorialspoint.com/mongodb/index.htm
 ### Documentazione utile per utilizzo Mongoose
 https://mongoosejs.com/
 
+### Repository GitHub professor Marco Robol
+https://github.com/2020-unitn-SE2
 
 
