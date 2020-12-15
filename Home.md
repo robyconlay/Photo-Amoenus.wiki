@@ -3,8 +3,6 @@
 ## Parte Introduttiva
 
 ### Link repository
-![](https://travis-ci.com/robyconlay-uni/Photo-Amoenus.svg?token=fvKtL7ZqYB3fRRxzP5pT&branch=development)
-
 https://github.com/robyconlay-uni/Photo-Amoenus
 
 ### Info membri
@@ -165,14 +163,14 @@ Dall'esperienza maturata durante il primo sprint, all'inizio di questa seconda p
 Si sono rivelati molto importanti, ad esempio, i supporti in un secondo momento per quel che concerne la parte di testing del programma e di creazione a livello front-end, che si è rivelato essere un lavoro parecchio impegnativo e protratto nel tempo. Sono avvenute spesso situazioni di confronto ad esempio in coppie, per risolvere una determinata problematica.
 
 ### How To Demo
+Link HerokuApp: https://photo-amoenus.herokuapp.com/
+
+Il nostro progetto può essere testato sia sulla piattaforma offerta da Heroku che su un browser dopo aver scaricato il file .zip della repository di GitHub (il cui link è disponibile all'inizio di questo file). Per Heroku il link da utilizzare è quello nella riga antecedente, mentre di seguito segnaliamo la corretta modalità di avvio del progetto nel caso di download della repository GitHub.
+
 Per avviare il server e il nostro servizio in generale si dovrà innanzitutto di installare le dipendenze necessarie.
 Per fare ciò si può digitare nel terminale 
 
 `npm install` (il comando può richiedere qualche minuto per l'esecuzione)
-
-Alternativamente, se non dovesse scaricare tutte le dipendenze necessarie, aggiungere da terminale il comando:
-
-`npm install --save jsonwebtoken
 
 Successivamente per far partire il server utilizzare il comando:
 
@@ -201,8 +199,35 @@ La pagina ADD LOCATION permette di aggiungere una nuova location all'interno del
 In tutte le pagine è presente il logo della nostra applicazione che, se premuto, permette di fare ritorno alla HomePage.
 
 ### Testing
+![](https://travis-ci.com/robyconlay-uni/Photo-Amoenus.svg?token=fvKtL7ZqYB3fRRxzP5pT&branch=development)
 
-Link al file: https://docs.google.com/spreadsheets/d/1cL0Hx-P6nptr4N_Ke6AZWWEDxtdBBmYa/
+Link a Travis-CI: https://travis-ci.com/github/robyconlay-uni/Photo-Amoenus
+
+Link al file con documentazione testing: https://docs.google.com/spreadsheets/d/1cL0Hx-P6nptr4N_Ke6AZWWEDxtdBBmYa/
+
+La nostra strategia di testing si basa sul verificare la maggior parte dei casi di funzionamento o malfunzionamento delle API delle nostre principali funzioni. Sono state testate le seguenti funzionalità (visibili anche nel file con la documentazione al link sovrastante):
+> checkReports
+* GET: tutti i report presenti nel sistema, specifico report presente nel sistema, specifico report con ID valido ma non esistente, specifico report con ID non valido
+***
+> favourites
+* GET: tutti i preferiti presenti nel sistema, preferiti di un utente senza preferiti, preferiti di un utente non loggato
+* POST: preferito di un utente loggato, preferito già presente di un utente loggato
+* DELETE: preferito di un utente loggato, preferito già rimosso di un utente loggato, tutti i preferiti di un utente loggato
+***
+> locations
+* POST: location da utente non loggato
+* GET: tutte le locations nel sistema, singola location nel sistema, singola location con ID valido ma non esistente, singola location con ID non valido
+* DELETE: singola location con ID non valido, singola location con ID non specificato
+* PATCH: singola location presente nel sistema, singola location con ID non valido, singola location con ID non specificato
+***
+> registration
+* POST: nuovo utente, nuovo utente senza invio parametri, utente già presente nel sistema, login utente già registrato, login utente non ancora registrato, login con mail non specificata, login con password non specificata
+* DELETE: utente presente nel sistema, utente con ID non specificato
+***
+> report
+* POST: nuovo report, report senza invio parametri, report da utente non loggato
+***
+Alcuni test avrebbero richiesto maggior tempo per essere implementati, per questo motivo non è stato chiaramente possibile coprire tutte le possibilità di risultato delle nostre funzioni. Nonostante questo, si è cercato il miglior compromesso tra ricerca dei risultati attesi e la possibile scoperta di risultati inaspettati.
 
 ### Sprint Retrospective
 In questo secondo sprint si è cercato di fare tesoro degli errori maturati durante il primo, per questo motivo, come precedentemente detto, si è cercato di snellire il lavoro di ogni componente in modo che si potesse avere la certezza di portare a termine quanto previsto, ed eventualmente valutare in un secondo momento funzionalità in più da poter essere implementate.
