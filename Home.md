@@ -200,6 +200,16 @@ La pagina ADD LOCATION permette di aggiungere una nuova location all'interno del
 
 In tutte le pagine è presente il logo della nostra applicazione che, se premuto, permette di fare ritorno alla HomePage.
 
+AMMINISTRATORE DI SISTEMA:
+Facendo il login all'interno del sistema con le seguenti credenziali:
+
+```
+email : manager@hotmail.it
+password : 1234
+```
+
+si accede al programma in qualità di amministratore di sistema. Solamente in questo caso sarà possibile visualizzare una funzionalità in più, ossia REPORT LIST. Tramite questa funzione l'amministratore potrà avere una visuale completa di tutti i report che sono stati segnalati fino a quel momento e accedere velocemente alla location in questione.
+
 ### Testing
 ![](https://travis-ci.com/robyconlay-uni/Photo-Amoenus.svg?token=fvKtL7ZqYB3fRRxzP5pT&branch=main)
 
