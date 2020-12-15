@@ -199,7 +199,7 @@ La pagina ADD LOCATION permette di aggiungere una nuova location all'interno del
 In tutte le pagine è presente il logo della nostra applicazione che, se premuto, permette di fare ritorno alla HomePage.
 
 ### Testing
-![](https://travis-ci.com/robyconlay-uni/Photo-Amoenus.svg?token=fvKtL7ZqYB3fRRxzP5pT&branch=development)
+![](https://travis-ci.com/robyconlay-uni/Photo-Amoenus.svg?token=fvKtL7ZqYB3fRRxzP5pT&branch=main)
 
 Link a Travis-CI: https://travis-ci.com/github/robyconlay-uni/Photo-Amoenus
 
