@@ -3,7 +3,7 @@
 ## Parte Introduttiva
 
 ### Link repository
-![](https://travis-ci.com/robyconlay-uni/Photo-Amoenus.svg?token=fvKtL7ZqYB3fRRxzP5pT&branch=main)
+![](https://travis-ci.com/robyconlay-uni/Photo-Amoenus.svg?token=fvKtL7ZqYB3fRRxzP5pT&branch=development)
 
 https://github.com/robyconlay-uni/Photo-Amoenus
 
@@ -31,6 +31,8 @@ La cartella 'uploads' è necessaria per salvare le immagini che l'utente cariche
 
 ### Strategia di branching
 Durante il primo Sprint il gruppo ha optato per utilizzare la strategia del "Feature Branch Workflow".
+Durante il secondo, invece, si sono utilizzate due modalità differenti in due momenti diversi del lavoro. Infatti in un primo momento, finchè la necessità era quella di implementare funzioni di una certa rilevanza all'interno del progetto, si è proseguiti sulla via del "Feature Branch Workflow", in modo che ogni componente potesse lavorare su di un proprio branch, fino al momento della merge con il branch "development".
+Successivamente invece, quando si è trattato di apportare solamente "migliorie" all'interno del progetto, si è deciso di comune accordo di passare ad una strategia di "Centralized Workflow", utilizzando lo stesso branch "development" come possibile simulazione del branch "Main". "Main" è stato infine costruito nel momento in cui il branch "development" è risultato completo e funzionante in tutti i suoi aspetti.
 
 ### Definition of done
 Il primo Sprint potrà considerarsi concluso nel momento in cui:
@@ -144,7 +146,7 @@ Si sono quindi implementate diverse funzioni 'secondarie' del programma, quali l
 Come si diceva, si è migliorata anche la parte relativa al front-end, conferendo al sito stesso una presentazione più gradevole e user friendly, in modo da risultare maggiormente utilizzabile in modalità client. 
 
 ### Sprint Planning
-#### Link allo Sprint Backlog #1
+#### Link allo Sprint Backlog #2
 https://docs.google.com/spreadsheets/d/1ofzVhWGJhy1vRpd5BaiphX_jICt8VJOd5XJSfn2kl8o/
 
 ### Dinamiche di gruppo
@@ -184,11 +186,11 @@ Dalla homepage, al primo accesso, è possibile accedere alle seguenti funzionali
 * SEARCH, per ricercare i luoghi già presenti nel sistema
 * LOGIN, per autenticarsi nel caso in cui si possieda già un account all'interno del sistema
 * REGISTRATION, per crearsi un account utente all'interno del sistema
-* PREFERITI, per visionare i propri preferiti (vuoti in caso di utente non loggato)
 
 Nel momento in cui ci si registra, viene successivamente richieste di autenticarsi e, una volta fatto, alla HomePage si aggiungono le funzionalità:
 * ADD LOCATION, per aggiungere un luogo all'interno del sistema
 * LOGOUT, per uscire dall'autenticazione nel sistema
+* PREFERITI, per visionare i propri preferiti
 
 La pagina REGISTRATION richiede uno username, un email e una password, da inserire due volte per confermarne la correttezza.
 La pagina LOGIN ha un campo di inserimento email ed uno di inserimento password.
