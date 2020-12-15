@@ -77,6 +77,11 @@ La modalità asincrona prevedeva invece il lavoro singolo di ogni componente, po
 Link al file: https://docs.google.com/spreadsheets/d/1GxFDSm3fydGjpUUgv-KDpypE8i6qkxc6/edit#gid=226579500
 
 ![](https://user-images.githubusercontent.com/63003491/100259436-7f9bcd80-2f48-11eb-8a07-09c7d7fca92d.jpg)
+
+Sprint 2:
+Link al file: https://drive.google.com/file/d/1xujnTweFI5fx-n-A4eCllqBainqSAvBI/view?usp=sharing
+
+![](https://user-images.githubusercontent.com/63003491/102240714-758e3e80-3ef8-11eb-896b-890420a0c5ad.png)
 ### Backlog Grooming
 Durante la modalità sincrona del lavoro di gruppo si considerava se necessario una revisione del Backlog e delle User Stories. In alcuni casi, infatti, si è rivelato necessario suddividere una user story troppo impegnativa in termini di lavoro in due User Stories, in modo da alleggerire il carico di lavoro del componente in questione. Questo fattore è riuscito ad amalgamarsi con il suo opposto, cioè la necessità di rendere più "laboriosa" l'attività di un componente, che poteva aver trovato particolarmente agile lo sviluppo della User Story a lui assegnata. Il componente che, appunto, si rendeva conto di aver concluso più velocemente del previsto il suo compito, si è messo a disposizione del gruppo in modo da dare un concreto aiuto a chi invece stava faticando di più nel proprio assignment.
 Una fase importante all'interno del nostro progetto, riguardo il Backlog Grooming, è stata la necessità di priorizzare gli aspetti e le funzionalità legate alla parte back-end e, parallelamente, di trascurare maggiormente, solo per questo primo sprint, gli aspetti grafici e più legati al front-end, in modo da assicurare una struttura solida che prevedesse il funzionamento minimo dell'applicazione.
