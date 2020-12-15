@@ -167,7 +167,7 @@ Link HerokuApp: https://photo-amoenus.herokuapp.com/
 
 Il nostro progetto può essere testato sia sulla piattaforma offerta da Heroku che su un browser dopo aver scaricato il file .zip della repository di GitHub (il cui link è disponibile all'inizio di questo file). Per Heroku il link da utilizzare è quello nella riga antecedente, mentre di seguito segnaliamo la corretta modalità di avvio del progetto nel caso di download della repository GitHub.
 
-Per avviare il server e il nostro servizio in generale si dovrà innanzitutto di installare le dipendenze necessarie.
+Per avviare il server e il nostro servizio in generale si dovrà innanzitutto installare le dipendenze necessarie.
 Per fare ciò si può digitare nel terminale 
 
 `npm install` (il comando può richiedere qualche minuto per l'esecuzione)
