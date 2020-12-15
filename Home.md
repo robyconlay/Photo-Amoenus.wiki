@@ -78,10 +78,6 @@ Link al file: https://docs.google.com/spreadsheets/d/1GxFDSm3fydGjpUUgv-KDpypE8i
 
 ![](https://user-images.githubusercontent.com/63003491/100259436-7f9bcd80-2f48-11eb-8a07-09c7d7fca92d.jpg)
 
-Sprint 2:
-Link al file: https://drive.google.com/file/d/1xujnTweFI5fx-n-A4eCllqBainqSAvBI/view?usp=sharing
-
-![](https://user-images.githubusercontent.com/63003491/102240908-aff7db80-3ef8-11eb-90ae-32377b0f83a5.png)
 ### Backlog Grooming
 Durante la modalità sincrona del lavoro di gruppo si considerava se necessario una revisione del Backlog e delle User Stories. In alcuni casi, infatti, si è rivelato necessario suddividere una user story troppo impegnativa in termini di lavoro in due User Stories, in modo da alleggerire il carico di lavoro del componente in questione. Questo fattore è riuscito ad amalgamarsi con il suo opposto, cioè la necessità di rendere più "laboriosa" l'attività di un componente, che poteva aver trovato particolarmente agile lo sviluppo della User Story a lui assegnata. Il componente che, appunto, si rendeva conto di aver concluso più velocemente del previsto il suo compito, si è messo a disposizione del gruppo in modo da dare un concreto aiuto a chi invece stava faticando di più nel proprio assignment.
 Una fase importante all'interno del nostro progetto, riguardo il Backlog Grooming, è stata la necessità di priorizzare gli aspetti e le funzionalità legate alla parte back-end e, parallelamente, di trascurare maggiormente, solo per questo primo sprint, gli aspetti grafici e più legati al front-end, in modo da assicurare una struttura solida che prevedesse il funzionamento minimo dell'applicazione.
@@ -160,10 +156,13 @@ Non si sono mai palesate difficoltà nel dialogo di gruppo o fraintendimenti gra
 
 ### Burndown Chart
 
-Link al file: 
 
-![]()
+Sprint 2:
+Link al file: https://drive.google.com/file/d/1xujnTweFI5fx-n-A4eCllqBainqSAvBI/view?usp=sharing
+
+![](https://user-images.githubusercontent.com/63003491/102240908-aff7db80-3ef8-11eb-90ae-32377b0f83a5.png)
 ### Backlog Grooming
+
 Dall'esperienza maturata durante il primo sprint, all'inizio di questa seconda parte, si è cercato di assegnare carichi di lavoro più equilibrati ai vari componenti. Non è stata necessaria una revisione delle User Stories, quanto più è stato invece di aiuto il fatto che alcuni componenti abbiano trovato relativamente poche difficoltà nello svolgere i loro compiti, e siano così subentrati a supporto di coloro che invece stavano impiegando più tempo nel risolvimento di varie problematiche.
 Si sono rivelati molto importanti, ad esempio, i supporti in un secondo momento per quel che concerne la parte di testing del programma e di creazione a livello front-end, che si è rivelato essere un lavoro parecchio impegnativo e protratto nel tempo. Sono avvenute spesso situazioni di confronto ad esempio in coppie, per risolvere una determinata problematica.
 
